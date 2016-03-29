@@ -1,1 +1,1 @@
-Test of documentation
+Documentation Home
